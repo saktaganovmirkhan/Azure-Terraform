@@ -15,3 +15,11 @@ az vm list-skus --size Standard_B2ats_v2 --all --query "[].{Region:locations[0],
 
 Проверьте квоту в выбранном регионе (чтобы убедиться, что нужные vCPU свободны):
 az vm list-usage --location <регион_из_шага_2> -o table
+
+
+terraform fmt -recursive
+terraform init
+terraform validate
+terraform plan
+terraform apply
+terraform destroy
